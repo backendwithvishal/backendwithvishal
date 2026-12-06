@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vishal%20Sanam&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Backend%20%26%20AI%20Engineer%20%7C%20API%20Architect%20%7C%20Agentic%20RAG&descSize=18&descAlignY=58&descColor=a0a0c0" width="100%"/>
+  <img src="assets/banner.svg" alt="Vishal Sanam" width="100%"/>
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+scalable+backend+systems+%F0%9F%9A%80;Designing+fault-tolerant+APIs+%F0%9F%8C%90;Building+Agentic+RAG+%26+multi-agent+AI+%F0%9F%A4%96;Event-driven+%26+real-time+architecture+%E2%9A%A1)](https://git.io/typing-svg)
+**🚀 Scalable backend systems &nbsp;·&nbsp; 🌐 Fault-tolerant APIs &nbsp;·&nbsp; 🤖 Agentic RAG &amp; multi-agent AI &nbsp;·&nbsp; ⚡ Event-driven architecture**
 
 </div>
 
@@ -239,7 +239,7 @@ A real-time financial data aggregation and AI analysis platform.
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Open+for+Full-time+Opportunities;Available+for+Internships;Ready+for+Freelance+Projects;Let%27s+Build+Something+Great!)](https://git.io/typing-svg)
+**Open for Full-time &nbsp;·&nbsp; Internships &nbsp;·&nbsp; Freelance — Let's build something great!**
 
 <br/>
 
@@ -282,9 +282,7 @@ A real-time financial data aggregation and AI analysis platform.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8B8B9E&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by.+Let%27s+build+together.)](https://git.io/typing-svg)
+<img src="assets/footer.svg" alt="Footer" width="100%"/>
 
 <sub>Crafted with precision by <a href="https://github.com/backendwithvishal">Vishal Sanam</a></sub>
 </div>
