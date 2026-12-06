@@ -1,14 +1,12 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Vishal Sanam" width="100%"/>
+
+# Vishal Sanam
+
+### Backend & AI Engineer &nbsp;·&nbsp; API Architect &nbsp;·&nbsp; Agentic RAG
+
+**🚀 Scalable backend systems &nbsp;·&nbsp; 🌐 Fault-tolerant APIs &nbsp;·&nbsp; 🤖 Agentic RAG & multi-agent AI &nbsp;·&nbsp; ⚡ Event-driven architecture**
+
 </div>
-
-<div align="center">
-
-**🚀 Scalable backend systems &nbsp;·&nbsp; 🌐 Fault-tolerant APIs &nbsp;·&nbsp; 🤖 Agentic RAG &amp; multi-agent AI &nbsp;·&nbsp; ⚡ Event-driven architecture**
-
-</div>
-
-<br/>
 
 <div align="center">
 
@@ -181,7 +179,8 @@ A real-time financial data aggregation and AI analysis platform.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=backendwithvishal&theme=tokyonight&hide_border=true"/>
+[![Followers](https://img.shields.io/github/followers/backendwithvishal?style=for-the-badge&logo=github&logoColor=white&color=7C6AFF)](https://github.com/backendwithvishal?tab=followers)
+[![Profile](https://img.shields.io/badge/View_All_Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/backendwithvishal?tab=repositories)
 
 </div>
 
@@ -282,7 +281,7 @@ A real-time financial data aggregation and AI analysis platform.
 
 <div align="center">
 
-<img src="assets/footer.svg" alt="Footer" width="100%"/>
+<sub>Thanks for stopping by. Let's build together.</sub>
 
-<sub>Crafted with precision by <a href="https://github.com/backendwithvishal">Vishal Sanam</a></sub>
+<br/><sub>Crafted with precision by <a href="https://github.com/backendwithvishal">Vishal Sanam</a></sub>
 </div>
