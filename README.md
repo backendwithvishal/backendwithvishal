@@ -1,17 +1,28 @@
-
 <div align="center">
 
 # Vishal Sanam
 
-### Backend Developer | Python, Node.js & AI
+### Backend Developer | Python • Node.js • AI
 
-Building backend APIs, real-time services, and AI-powered applications.
+Building reliable backend systems, scalable APIs, and AI-powered applications.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-sanam-3a95933a7)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vsanam783@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/backendwithvishal)
+<br/>
 
-📍 Thane, Maharashtra, India · Open to backend developer roles and internships
+<a href="https://github.com/backendwithvishal">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/vishal-sanam-3a95933a7">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:vsanam783@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=backendwithvishal&style=flat-square&color=6366f1&label=PROFILE+VIEWS" alt="Profile views"/>
+
+**Thane, Maharashtra, India** · Open to Backend Developer Opportunities
 
 </div>
 
@@ -19,128 +30,185 @@ Building backend APIs, real-time services, and AI-powered applications.
 
 ## About Me
 
-I'm a 2026 BCA graduate interested in backend development and AI engineering. I work with Python and Node.js to build REST APIs, backend services, database integrations, and AI-powered applications.
+I'm a 2026 BCA graduate focused on backend development and AI engineering.
 
-I enjoy understanding how systems work behind the scenes, solving backend problems, and improving reliability through clear application structure and practical engineering patterns.
+I enjoy building backend applications, designing REST APIs, working with databases, and integrating AI capabilities into real-world applications.
+
+My primary interests include Python, Node.js, API development, database management, and agentic AI systems.
 
 ```javascript
 const vishal = {
-  education: "Bachelor of Computer Applications (BCA)",
+  role: "Backend Developer",
+  education: "BCA Graduate (2026)",
   location: "Thane, Maharashtra, India",
-  interests: [
-    "Backend Development",
-    "API Development",
-    "AI and LLM Integration",
-    "Database Design",
-    "Real-time Applications"
-  ],
+
   languages: ["Python", "JavaScript"],
-  backend: ["Node.js", "Express.js", "FastAPI", "REST APIs"],
-  databases: ["MongoDB", "PostgreSQL", "Redis", "Qdrant"],
-  currentlyLearning: ["System Design", "Kubernetes", "GraphQL"],
-  openTo: ["Full-time Roles", "Internships"]
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "FastAPI",
+    "REST APIs",
+    "WebSockets"
+  ],
+
+  databases: [
+    "MongoDB",
+    "PostgreSQL",
+    "Redis",
+    "Qdrant"
+  ],
+
+  ai: [
+    "LangChain",
+    "LangGraph",
+    "Agentic RAG",
+    "LLM Integration"
+  ],
+
+  tools: [
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Postman"
+  ],
+
+  currentlyLearning: [
+    "System Design",
+    "Kubernetes",
+    "GraphQL"
+  ]
 };
 ```
 
+---
+
 ## Featured Projects
 
-### 🧳 Multi-AI-Agent Travel Platform
+### 01. Multi-AI-Agent Travel Platform
 
-A multi-agent travel application built around an AI workflow and backend APIs.
+**Python · FastAPI · LangGraph · PostgreSQL · Redis · Docker**
 
-- Built with FastAPI and LangGraph to coordinate specialist agents.
-- Uses a supervisor-based workflow to manage tasks between agents.
-- Includes parallel agent execution and workflow validation.
-- Supports streaming workflow updates and human approval steps.
-- Integrates external tools through MCP servers.
-- Uses PostgreSQL for persistence and checkpointing.
+A multi-agent AI travel orchestration platform that coordinates specialized agents through structured workflows.
 
-**Tech:** Python · FastAPI · LangGraph · PostgreSQL · Redis · Docker
+- Built backend APIs using FastAPI.
+- Implemented multi-agent orchestration using LangGraph.
+- Used supervisor-based workflows to coordinate specialist agents.
+- Added parallel execution and workflow validation.
+- Integrated external tools using MCP servers.
+- Implemented PostgreSQL-based persistence and checkpointing.
+- Supported streaming workflow updates and human-in-the-loop approval.
 
-[View repository](https://github.com/backendwithvishal/Multi_AI_Agent)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/backendwithvishal/Multi_AI_Agent)
 
-### 📈 Global-Fit Ultra
+---
 
-A backend platform for financial data aggregation and AI-powered analysis.
+### 02. Global-Fit Ultra
 
-- Built REST APIs using Node.js and Express.js.
-- Integrates external financial data sources.
-- Uses parallel request handling for external API calls.
-- Includes a retrieval-augmented generation workflow for financial documents.
-- Uses Qdrant for vector search and Redis for caching.
-- Uses Socket.IO for real-time updates and RabbitMQ for background jobs.
+**Node.js · Express.js · MongoDB · Redis · Qdrant · RabbitMQ**
 
-**Tech:** Node.js · Express.js · MongoDB · Redis · Qdrant · RabbitMQ
+A backend platform for financial data aggregation and AI-powered financial analysis.
 
-[View repository](https://github.com/backendwithvishal/Backend_Global_Fit_Ulttra)
+- Developed REST APIs using Node.js and Express.js.
+- Integrated external financial data providers.
+- Implemented parallel API requests for data aggregation.
+- Built a hybrid RAG workflow for financial documents.
+- Used Qdrant for vector search and Redis for caching.
+- Integrated Socket.IO for real-time communication.
+- Used RabbitMQ for background job processing.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/backendwithvishal/Backend_Global_Fit_Ulttra)
 
 ---
 
 ## Technical Skills
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,javascript" alt="Python and JavaScript"/>
 
 ### Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=postman&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
 
-### Databases and Messaging
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend technologies"/>
 
-### AI and LLM Tools
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-FF6600?style=flat-square)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square)
+### Databases
 
-### Tools and DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" alt="Database technologies"/>
+
+### AI & LLM Development
+
+<img src="https://skillicons.dev/icons?i=langchain" alt="LangChain"/>
+
+### Tools & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman" alt="Development tools"/>
+
+</div>
+
+### Additional Technologies
+
+- **AI:** LangGraph, Agentic RAG, OpenAI, Groq, OpenRouter, FastMCP
+- **Messaging:** RabbitMQ
+- **Backend:** REST APIs, WebSockets, Socket.IO
+- **Security:** JWT, PASETO, RBAC, TOTP/MFA
+- **DevOps:** GitHub Actions, Prometheus
 
 ---
 
-## Currently Learning
-
-- System Design and backend architecture
-- Kubernetes and container orchestration
-- GraphQL
-- Building and evaluating AI-powered backend workflows
-
----
-
-## GitHub
+## GitHub Statistics
 
 <div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/backendwithvishal?style=for-the-badge&logo=github)](https://github.com/backendwithvishal?tab=followers)
-[![Repositories](https://img.shields.io/badge/View_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/backendwithvishal?tab=repositories)
+<a href="https://github.com/backendwithvishal">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=backendwithvishal&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+</a>
+
+<a href="https://github.com/backendwithvishal">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=backendwithvishal&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=backendwithvishal&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## Contact
+## Currently Learning
 
-- **Email:** [vsanam783@gmail.com](mailto:vsanam783@gmail.com)
-- **LinkedIn:** [linkedin.com/in/vishal-sanam-3a95933a7](https://www.linkedin.com/in/vishal-sanam-3a95933a7)
-- **GitHub:** [github.com/backendwithvishal](https://github.com/backendwithvishal)
+- System Design and scalable backend architecture
+- Kubernetes and container orchestration
+- GraphQL and API design
+- AI agent workflows and LLM evaluation
+- Backend performance and reliability
 
-I'm open to backend development opportunities and internships. Feel free to connect.
+---
+
+## Let's Connect
+
+I'm open to backend development opportunities, internships, and interesting technical collaborations.
 
 <div align="center">
+
+<a href="mailto:vsanam783@gmail.com">
+  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/vishal-sanam-3a95933a7">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<br/><br/>
+
+**Email:** vsanam783@gmail.com
+
+**LinkedIn:** [Vishal Sanam](https://www.linkedin.com/in/vishal-sanam-3a95933a7)
+
+**GitHub:** [@backendwithvishal](https://github.com/backendwithvishal)
+
+<br/>
 
 *Thanks for visiting my profile!*
 
