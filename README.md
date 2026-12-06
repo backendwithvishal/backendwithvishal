@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+scalable+backend+systems+%F0%9F%9A%80;Designing+fault-tolerant+APIs+%F0%9F%8C%90;Building+Agentic+RAG+%26+multi-agent+AI+%F0%9F%A4%96;Event-driven+%26+real-time+architecture+%E2%9A%A1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+scalable+backend+systems+%F0%9F%9A%80;Designing+fault-tolerant+APIs+%F0%9F%8C%90;Building+Agentic+RAG+%26+multi-agent+AI+%F0%9F%A4%96;Event-driven+%26+real-time+architecture+%E2%9A%A1)](https://git.io/typing-svg)
 
 </div>
 
@@ -30,7 +30,7 @@
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 ## 👨‍💻 About Me
 
@@ -85,7 +85,7 @@ I design and build **robust, scalable backend systems**: RESTful APIs, real-time
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 ## 🚀 Featured Projects
 
@@ -131,7 +131,7 @@ A real-time financial data aggregation and AI analysis platform.
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 ## 🛠️ Tech Stack
 
@@ -175,17 +175,17 @@ A real-time financial data aggregation and AI analysis platform.
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=backendwithvishal&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=backendwithvishal&theme=tokyonight&hide_border=true"/>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 ## ⚡ Skills & Expertise
 
@@ -233,13 +233,13 @@ A real-time financial data aggregation and AI analysis platform.
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Open+for+Full-time+Opportunities;Available+for+Internships;Ready+for+Freelance+Projects;Let%27s+Build+Something+Great!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Open+for+Full-time+Opportunities;Available+for+Internships;Ready+for+Freelance+Projects;Let%27s+Build+Something+Great!)](https://git.io/typing-svg)
 
 <br/>
 
@@ -278,13 +278,13 @@ A real-time financial data aggregation and AI analysis platform.
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+---
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8B8B9E&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by.+Let%27s+build+together.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8B8B9E&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by.+Let%27s+build+together.)](https://git.io/typing-svg)
 
 <sub>Crafted with precision by <a href="https://github.com/backendwithvishal">Vishal Sanam</a></sub>
 </div>
