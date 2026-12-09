@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Vishal%20Sanam&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20AI%20Engineer&descSize=20&descAlignY=58" alt="Vishal Sanam - Backend and AI Engineer" width="100%" />
+<h1>Vishal Sanam</h1>
+<h3>Backend &amp; AI Engineer</h3>
 
 <a href="https://github.com/backendwithvishal">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C6AFF&center=true&vCenter=true&width=700&lines=Backend+%26+AI+Engineer;FastAPI+%7C+Node.js+%7C+Express;Agentic+RAG+%7C+LangGraph+%7C+MCP;Scalable+microservices+that+handle+failure+gracefully" alt="Typing animation" />
@@ -51,7 +52,7 @@ const vishal = {
     "Message queues and event-driven design",
   ],
 
-  learning: ["Kubernetes", "GraphQL", "System Design"],
+  learning: ["Kubernetes", "GraphQL", "System Design", "Apache Kafka"],
   openTo:   ["Full-time", "Internships", "Freelance"],
 };
 ```
@@ -213,12 +214,13 @@ flowchart LR
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=backendwithvishal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=backendwithvishal&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com/?user=backendwithvishal&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=backendwithvishal&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+<br /><br />
+
+![Followers](https://img.shields.io/github/followers/backendwithvishal?style=for-the-badge&logo=github&color=7C6AFF&label=Followers)
+
+<img src="https://ghchart.rshah.org/7C6AFF/backendwithvishal" alt="Contribution chart" width="100%" />
 
 </div>
 
@@ -228,10 +230,10 @@ flowchart LR
 
 | | Topic | Focus |
 |---|---|---|
+| 📨 | **Apache Kafka** | Event streaming and distributed messaging |
+| 🏗️ | **System Design** | Large-scale distributed systems |
 | ☸️ | **Kubernetes** | Container orchestration at scale |
 | 🔗 | **GraphQL** | Flexible API design |
-| 🏗️ | **System Design** | Large-scale distributed systems |
-| 🤖 | **Agentic AI** | Production LLM pipelines |
 
 ---
 
@@ -244,7 +246,5 @@ I'm open to **full-time roles, internships and freelance projects**. The quickes
 [![Email me](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vsanam783@gmail.com)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-sanam-3a95933a7)
 [![Join my Discord](https://img.shields.io/badge/Join_my_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9qfX7QHapM)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer" width="100%" />
 
 </div>
